@@ -1,5 +1,3 @@
-# Building Navigation In
-
 Navigation is a bit quirky in 2D Unity.  In order to make it work at all, the [NavMeshPlus](https://github.com/h8man/NavMeshPlus) module is used to build a navmesh based on 2D items.
 
 Key points of setup:
